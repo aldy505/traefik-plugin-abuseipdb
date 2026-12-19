@@ -1,0 +1,11 @@
+displayName: AbuseIPDB
+type: middleware
+
+import: github.com/aldy505/traefik-plugin-abuseipdb
+
+summary: 'Block abusive clients using AbuseIPDB direct lookups or a plaintext blacklist file'
+
+testData:
+  mode: direct
+  apiKey: test
+  abuseConfidenceScore: 75
